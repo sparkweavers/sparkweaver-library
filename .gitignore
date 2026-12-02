@@ -57,3 +57,6 @@ coverage/
 
 # Internal working notes, kept out of the public repository
 CLAUDE.md
+
+# graphify knowledge graph output
+graphify-out/
